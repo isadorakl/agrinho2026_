@@ -49,10 +49,10 @@ section h3 {
     color: #2E7D32;
 }
 
-/* Imagens de conteúdo */
+/* Imagens de conteúdo menores */
 .conteudo-img {
     width: 100%;
-    max-width: 800px;
+    max-width: 400px; /* Diminuído para 400px */
     height: auto;
     display: block;
     margin: 10px auto;
